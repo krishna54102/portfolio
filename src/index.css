@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌑 Default (Dark) Theme */
+:root {
+  --primary: #6366f1; /* Indigo accent */
+  --bg: #0b0b0b;
+  --card: #101018;
+  --muted: #9ca3af;
+  --text: #f3f4f6;
+}
+
+/* 🌞 Light Theme */
+
+
+/* Base styles for theme transition */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for theme-aware elements */
+a, button {
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Optional: nicer selection color */
+::selection {
+  background-color: var(--primary);
+  color: white;
+}
