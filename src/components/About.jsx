@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import img from "../assets/myimage.jpg"; // make sure this image exists in /src/assets/
+import img from "../assets/myImage.jpg"; // make sure this image exists in /src/assets/
 
 const About = () => {
   return (
