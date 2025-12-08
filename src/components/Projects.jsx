@@ -1,12 +1,14 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import price from "../assets/image.png";
+import price from "../assets/ecomers.png";
 import calculator from "../assets/cal.png";
 import formValidation from "../assets/form.jpg";
 import rayromano from "../assets/c1.jpg";
-import vsplash from "../assets/c2.jpg";
+import social from "../assets/social.png";
+import publer from "../assets/c2.jpg";
 import confroom from "../assets/c3.jpeg";
-import ola from "../assets/c4.jpg";
+import studio from "../assets/c4.jpg";
+import notes from "../assets/notes.png";
 
 
 const all = [
@@ -22,77 +24,107 @@ const all = [
   },
   {
     id: 2,
-    title: "E-Commerce",
-    cats: ["Full Stack"],
-    img: price,
-    desc: "Price Comparison For Online Shopping By Web Scraping ",
-    details:
-      "A Python-based project that scrapes product data from Amazon, Flipkart, and Croma using BeautifulSoup and Selenium.It compares prices, uses ML (TF-IDF, cosine similarity) to match similar items, and suggests the best deals with optional alerts.",
-    link: "#",
+  title: "UltraShop",
+  cats: ["Front End"],
+  img: price, 
+  desc: "A modern e-commerce web app with dynamic product listings and interactive shopping cart.",
+  details: "Built with React and Tailwind CSS, UltraShop fetches products from the Fake Store API and displays them with images, names, descriptions, and prices. It features a fully functional shopping cart, responsive design, and smooth hover animations, providing an engaging and seamless online shopping experience.",
+link: "https://e-commerce-app-amber-xi.vercel.app/",
   },
   {
     id: 3,
     title: "Online Calculator",
-  cats: ["Front End"],
+  cats: ["Front End", "Full Stack"],
   img: calculator,
   desc: "A simple web-based calculator built using HTML, CSS, and JavaScript.",
   details:
     "This project performs real-time arithmetic operations like addition, subtraction, multiplication, and division. It features a clean, responsive UI and demonstrates DOM manipulation, event handling, and JavaScript logic for instant results.",
- link: "#",
+ link: "https://online-calculator-virid.vercel.app/",
   },
   {
   id: 4,
-  title: "Form Validation System",
-  cats: ["Front End"],
-  img: formValidation,
-  desc: "A JavaScript-based system for validating user input in web forms.",
+  title: "React Notes App",
+  cats: ["Front End", "Full Stack"],
+  img: notes, 
+  desc: "A modern notes application built with React and Tailwind CSS allowing users to create, edit, search, and delete notes.",
   details:
-    "This project checks required fields, validates email format, and ensures password confirmation matches before form submission. It improves user experience by providing instant validation feedback using JavaScript and DOM manipulation.",
-  link: "#",
+    "This Notes App provides a clean and beautiful UI using Tailwind CSS, glassmorphism styling, and modular React components. Users can add, edit, delete, and search notes, with data persistent through localStorage. Designed to be responsive, intuitive, and fast.",
+  link: "https://react-notes-app-rho-pink.vercel.app/"
+},
+  {
+  id: 5,
+  title: "Form Validation System",
+  cats: ["Front End", "Full Stack"],
+  img: formValidation,
+ desc: "A React-based system for validating user input in web forms with Tailwind CSS.",
+  details:
+    "This project validates required fields, checks email format, and ensures password confirmation matches before submission. Built with React and Tailwind CSS, it provides instant feedback and a modern, responsive UI for improved user experience.",
+  link: "https://validation-form-six-kappa.vercel.app/"
 },
 {
-  id: 5,
+  id:6,
+  title: "Mini Social Feed",
+  cats: ["Front End"],
+  img:social, 
+  desc: "A React-based mini social media feed that displays posts with user info, images, and interactions.",
+  details: "This project mimics a simple social media feed where users can see posts with profile pictures, usernames, timestamps, content, and images. Built with React and Tailwind CSS, it features interactive 'like' buttons, responsive layout, and clean modern UI, demonstrating front-end design and state management.",
+  link: "https://mini-social-media-feed-beryl.vercel.app/"
+
+
+},
+{
+  id: 7,
   title: "Ray Romano Clone",
-  cats: ["Front End","clone"],
+  cats: ["clone"],
   img: rayromano,
   desc: "A responsive portfolio clone built using React.js and Tailwind CSS.",
   details:
     "This project recreates the Ray Romano portfolio website using React.js, JavaScript, and Tailwind CSS. It focuses on responsive UI, smooth animations, and reusable components for a professional portfolio experience.",
-  link: "#",
-},
-
-{
-  id: 6,
-  title: "vSplash Clone",
-  cats: ["Front End","clone"],
-  img: vsplash,
-  desc: "A modern vSplash website clone made with React.js and Tailwind CSS.",
-  details:
-    "Developed with React.js, JavaScript, and Tailwind CSS, this project replicates the vSplash website interface. It features pixel-perfect design, dynamic components, and a fully responsive layout for all devices.",
-  link: "#",
-},
-
-{
-  id: 7,
-  title: "Conference Room Booking Clone",
-  cats: ["Front End","clone"],
-  img: confroom,
-  desc: "A React.js and Tailwind CSS-based conference room booking UI clone.",
-  details:
-    "Built with React.js, JavaScript, and Tailwind CSS, this project replicates a conference room booking system. It includes interactive components, booking forms, and a clean, responsive layout for easy user interaction.",
-  link: "#",
+  link: "https://ryaroman.vercel.app/",
 },
 
 {
   id: 8,
-  title: "Ola Clone",
-  cats: ["Front End","clone"],
-  img: ola,
-  desc: "A frontend Ola app clone using React.js and Tailwind CSS.",
+  title: "Conference Room Booking Clone",
+  cats: ["clone"],
+  img: confroom,
+  desc: "A React.js and Tailwind CSS-based conference room booking UI clone.",
   details:
-    "This React.js and Tailwind CSS project recreates the Ola booking interface. It features modern UI design, component-based structure, responsive layouts, and interactive ride booking visuals for a realistic user experience.",
-  link: "#",
+    "Built with React.js, JavaScript, and Tailwind CSS, this project replicates a conference room booking system. It includes interactive components, booking forms, and a clean, responsive layout for easy user interaction.",
+  link: "https://confroom-gilt.vercel.app/",
 },
+
+{
+  id: 9,
+  title: "Publer Clone",
+  cats: ["clone"],
+  img:publer ,
+  desc: "A React-based social media scheduler that lets users draft, schedule, and preview posts across platforms.",
+  details: "This project mimics a social media scheduling tool like Publer. Users can create posts with text and images, select multiple social accounts, schedule posts for future dates, and preview them. Built with React and Tailwind CSS, it features a clean dashboard, interactive post cards, modals for scheduling, and a responsive modern UI.",
+  link: "https://publer.vercel.app/"
+},
+{
+  id: 10,
+  title: "Barbaro Studio Clone",
+  cats: ["clone"],
+  img: studio, 
+  desc: "A React and Tailwind CSS clone of the modern creative agency website, Barbaro Brand Studio.",
+  details: "This project recreates the UI/UX of Barbaro Brand Studio, featuring full-screen hero sections, interactive project showcases, smooth scroll animations, and responsive design. Built with React and Tailwind CSS, it demonstrates advanced front-end design techniques and modern web animations for an engaging user experience.",
+  link: "https://barbaro-brand-studio.vercel.app/"
+},
+{
+  id: 11,
+  title: "Feane Clone",
+  cats: ["clone"],
+  img: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" ,
+  desc: "A React-based clone of the Feane template website showcasing services, portfolio, and modern UI.",
+  details: "This project recreates the Feane website template using React and Tailwind CSS. It features a fully responsive landing page, service sections, portfolio gallery, client testimonials, and smooth scroll animations. The clone demonstrates modern front-end design, reusable React components, and Tailwind styling for an elegant and professional UI.",
+  link: "https://feane-clone-eosin.vercel.app/"
+}
+
+
+
+
 
 
 

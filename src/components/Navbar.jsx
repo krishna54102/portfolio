@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import res from "../assets/KP_SQL.pdf";
+import res from "../assets/FRONTEND RESUME.pdf";
 
 const links = ["home", "about", "skills", "education", "projects", "contact"];
 
