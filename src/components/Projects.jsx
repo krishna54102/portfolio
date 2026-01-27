@@ -20,7 +20,7 @@ const all = [
     desc: "React Bootcamp Management System .",
     details:
       "Powered Bootcamp Management System is a modern web application built with React.js, Tailwind CSS, and MongoDB. It enables user registration, login, and full CRUD operations for managing bootcamps and courses. The platform features a clean, responsive UI designed for a smooth admin experience",
-    link: "#",
+    link: "https://boot-camp-delta.vercel.app/",
   },
   {
     id: 2,
